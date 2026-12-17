@@ -1,4 +1,4 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>PaceTrack</title><link rel="stylesheet" href="style.css"></head><body>
-<div id="splash"><svg viewBox="0 0 100 100" width="85"><path d="M8 52H28L40 25 57 75 71 45H92" fill="none" stroke="#baf46c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><h1>PaceTrack</h1><p>Движение — это прогресс</p><div class="loading"></div></div>
-<header><div class="brand"><span class="mark">⌁</span> PaceTrack</div><button id="mode" class="mode" onclick="toggleDemo()">Личный журнал</button></header>
-<div id="notice"></div><main id="main"></main><nav id="nav"></nav><script src="app.js"></script></body></html>
+<div id="splash"><div class="splash-mark"><svg viewBox="0 0 100 100" width="76"><path d="M8 52H28L40 25 57 75 71 45H92" fill="none" stroke="#baf46c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h1>PaceTrack</h1><p id="splashGreeting">Движение — это прогресс</p><div class="loading-track"><span id="loadingProgress"></span></div><small id="loadingText">Собираем твой день</small></div>
+<header><div class="brand"><span class="mark">⌁</span> PaceTrack</div><button class="header-profile" onclick="navigate('profile')" aria-label="Открыть профиль">◎</button></header>
+<main id="main"></main><nav id="nav"></nav><script src="app.js"></script></body></html>
